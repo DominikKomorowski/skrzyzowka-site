@@ -1,0 +1,13 @@
+:root{--tlo:#F6EFE0;--karta:#FFFBF1;--tekst:#33302A;--tekst2:#665F53;--granat:#24344D;--krawedz:#D9C9A8;--rama:#B98E5E}
+*{box-sizing:border-box}
+body{margin:0;background:var(--tlo);color:var(--tekst);font:17px/1.55 "Gill Sans","Gill Sans Nova",Calibri,"Trebuchet MS",sans-serif}
+main{max-width:720px;margin:0 auto;padding:20px 16px 56px}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;padding:6px 0 14px;border-bottom:1px solid var(--krawedz)}
+a{color:var(--granat);text-underline-offset:3px}
+nav a{font-weight:600}
+h1{font-size:34px;line-height:1.15;margin:26px 0 6px;color:var(--granat)}
+h2{font-size:21px;margin:26px 0 4px}
+p{margin:8px 0}
+section{background:var(--karta);border:2px solid var(--rama);border-radius:14px;padding:4px 20px 18px;margin:22px 0}
+small,.stopka{color:var(--tekst2);font-size:15px}
+.uwaga{border-left:4px solid var(--granat);padding-left:12px}
